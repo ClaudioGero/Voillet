@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Camada_1"
+   version="1.1"
+   viewBox="0 0 600 120"
+   sodipodi:docname="VOillet.svg"
+   width="600"
+   height="120"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs10" />
+  <sodipodi:namedview
+     id="namedview10"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.76203704"
+     inkscape:cx="522.94046"
+     inkscape:cy="343.15917"
+     inkscape:window-width="1920"
+     inkscape:window-height="1122"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="Camada_1" />
+  <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1)  -->
+  <path
+     d="m 175.19822,67.493003 -19.294,19.079 h -44.085 l -19.077998,-18.863 v -32.552 l 19.293998,-19.079 h 44.085 l 19.079,18.863 v 32.552 z m -29.211,-30.827 h -24.145 l -6.144,6.036 v 17.138 l 6.252,6.144 h 24.252 l 6.036,-5.928 v -17.246 l -6.252,-6.144 z"
+     fill="#e8e0ff"
+     id="path1" />
+  <path
+     d="m 218.09322,16.833003 v 68.984 h -22.097 v -68.984 z"
+     fill="#e8e0ff"
+     id="path2" />
+  <path
+     d="m 299.90122,85.817003 h -58.745 v -68.984 h 22.097 v 47.858 h 36.648 z"
+     fill="#e8e0ff"
+     id="path3" />
+  <path
+     d="m 375.99622,85.817003 h -58.745 v -68.984 h 22.097 v 47.858 h 36.648 z"
+     fill="#e8e0ff"
+     id="path4" />
+  <path
+     d="m 451.87522,16.833003 9.485,9.485 -13.797,13.905 -6.036,-6.144 h -28.132 v 8.3 h 30.719 v 17.893 h -30.719 v 8.3 h 28.779 l 6.036,-5.928 13.582,13.689 -9.485,9.485 h -58.96 v -68.984 h 58.529 z"
+     fill="#e8e0ff"
+     id="path5" />
+  <path
+     d="m 491.64722,85.817003 v -48.289 h -22.744 v -20.695 h 67.907 v 20.695 h -22.743 v 48.289 z"
+     fill="#e8e0ff"
+     id="path6" />
+  <path
+     d="M 6.3732222,89.160003"
+     fill="#5fdbb2"
+     id="path7" />
+  <path
+     d="m 71.937222,25.518003 v 42.277 L 36.079222,103.21 2.2222444e-4,67.795003 v -42.277 H 22.688222 v 34.53 l 13.28,13.944 13.281,-13.834 v -34.64 z"
+     fill="#e8e0ff"
+     id="path8" />
+  <path
+     d="M 0.11822222,12.609003 12.228222,0.277 l 18.076,17.613003 -7.846,7.849 v 13.935 H 0.11822222 c 0,0 -0.266,-27.331 0,-27.066 z"
+     fill="#e8e0ff"
+     id="path9" />
+  <path
+     d="M 71.822222,12.505003 59.541222,0 l -18.331,17.861003 7.956,7.959 v 14.131 h 22.655 c 0,0 0.269,-27.716 0,-27.447 z"
+     fill="#e8e0ff"
+     id="path10" />
+</svg>
