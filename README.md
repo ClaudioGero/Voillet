@@ -53,3 +53,4 @@ Use only local `.env` files and rotate any key that may have been exposed previo
 
 This repository is focused on demonstrating the product direction and interaction model.
 A full production version would still require proper backend infrastructure, security hardening, transaction safety flows, and production-grade wallet architecture.
+# Voillet
